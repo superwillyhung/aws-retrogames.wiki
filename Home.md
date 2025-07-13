@@ -28,15 +28,18 @@ https://code.visualstudio.com › download
 
 Install the VS code IDE, and also install the Amazon Q Extension. 
 There will be a tab for extensions where you can search for the extension and install it, like this: 
+
 <img width="1705" height="708" alt="image" src="https://github.com/user-attachments/assets/2bdd74b0-f48c-4f53-a3af-e8b3909be7c4" />
 
 ### **5) Sign in to the extension using your Amazon Builders account to access Amazon Q developer.**
 
 Once installed, you will have to sign in to the Amazon Q Extension: 
 If you click the sign in button, it will prompt you with some steps to sign in, and once signed in, should look like this: 
+
 <img width="451" height="940" alt="image" src="https://github.com/user-attachments/assets/7b6afa86-f066-4544-8530-00f4bf1442ad" />
 
 Set up your Github Repository by cloning it:
+
 <img width="550" height="137" alt="image" src="https://github.com/user-attachments/assets/5439ed7c-fbf0-407c-8de0-e02cfecacbbd" />
 
 ### **6) Start coding by providing a detailed prompt of what you want to build.**
