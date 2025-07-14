@@ -11,6 +11,8 @@ https://us-east-1.credentials.signin.aws/
 
 Follow the prompts to Sign up with your email and details. 
 
+As this has been developed on a HTML page, this can also be hosted on a AWS S3, to host this as a static page with the game on it. 
+
 ### **2) Sign up for Github account, as requested from the AWS challenge to submit your code and documentation.**
 
 Sign up on Github: Sign up to GitHub
